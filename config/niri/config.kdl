@@ -316,3 +316,10 @@ binds {
     Alt+Print { screenshot-window; }
     Mod+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
 }
+
+// The top-left hot corner opens the overview whenever the pointer brushes it.
+gestures {
+    hot-corners {
+        off
+    }
+}
