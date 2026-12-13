@@ -63,6 +63,7 @@ be installed without changing anything.
 | `config/tmux/tmux.conf.local` | `~/.tmux.conf.local` | overrides for [oh-my-tmux](https://github.com/gpakosz/.tmux) (installer clones it to `~/.tmux`, links `~/.tmux.conf`): `C-b` prefix + `C-a` secondary, mouse, OS clipboard, extended keys, `prefix+X` kill session, `prefix+Backspace` fuzzy pane killer |
 | `config/swaylock/config` | `~/.config/swaylock/config` | screen locker (`Super+Alt+L`, idle, session panel) |
 | `config/starship.toml` | `~/.config/starship.toml` | prompt theme (opt-in: `export LINUX_SETUP_STARSHIP=1`) |
+| `config/wireplumber/wireplumber.conf.d/` | `~/.config/wireplumber/wireplumber.conf.d/` | never suspend ALSA outputs: after a suspend the ALC294 laptop speakers stay silent for ~8 s, cutting the start of videos |
 | `shell/bashrc.d-10-linux-setup.bashrc` | `~/.bashrc.d/` | prompt, git helpers, `tmux-clean` / `tmux-pick-kill`, guarded tool init (zoxide, micromamba, fzf) |
 | `shell/profile` | `~/.profile` (only if absent) | PATH for the whole session (`~/.local/bin`, micromamba, opencode) |
 | `assets/wallpapers/` | `~/Pictures/wallpaper/` | `dark.jpg` (desktop), `sunset-peaks.jpg` (lock screen); copied, not linked |

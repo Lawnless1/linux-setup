@@ -13,7 +13,7 @@ If you make a **meaningful change** to the user's setup, you MUST also update th
 - niri session: `~/.config/niri/config.kdl`, `~/.config/niri/scripts/*`,
   `~/.config/xdg-desktop-portal/niri-portals.conf`, `~/.config/noctalia/**`,
   `~/.config/fuzzel/*.ini`, `~/.config/walker/**`, `~/.config/elephant/desktopapplications.toml`,
-  `~/.config/swaylock/config`, `~/.config/foot/foot.ini`, `config/niri/niri.desktop`, `config/niri/systemd/*`
+  `~/.config/swaylock/config`, `~/.config/foot/foot.ini`, `~/.config/wireplumber/wireplumber.conf.d/*`, `config/niri/niri.desktop`, `config/niri/systemd/*`
 - `~/.tmux.conf.local` (repo: `config/tmux/tmux.conf.local`; `~/.tmux/` is the upstream oh-my-tmux clone — never edit it)
 - `~/.bashrc.d/10-linux-setup.bashrc`, `shell/profile` contents, `~/.config/starship.toml`, wallpaper in `~/Pictures/wallpaper/`
 - `packages/packages.tsv`, `scripts/**`, `patches/*`, `assets/wallpapers/*`

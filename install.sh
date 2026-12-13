@@ -98,6 +98,7 @@ link_to config/elephant/desktopapplications.toml .config/elephant/desktopapplica
 link_to config/foot/foot.ini            .config/foot/foot.ini
 link_to config/swaylock/config          .config/swaylock/config
 link_to config/starship.toml            .config/starship.toml
+link_to config/wireplumber/wireplumber.conf.d/51-alsa-no-suspend.conf .config/wireplumber/wireplumber.conf.d/51-alsa-no-suspend.conf
 chmod +x "$REPO_DIR"/config/niri/scripts/*.sh "$REPO_DIR"/scripts/*.sh
 
 # --- 3. tmux: oh-my-tmux framework (upstream clone, not vendored) + our overrides ---
