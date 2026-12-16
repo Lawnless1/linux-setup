@@ -417,6 +417,10 @@ tmux_conf_urlscan_options="--compact --dedupe"
 # start with mouse mode enabled
 set -g mouse on
 
+# let programs in a pane (ssh sessions, remote tmux/vim) set the system clipboard
+# via OSC 52; the default, external, silently drops their requests
+set -s set-clipboard on
+
 # clicking a tab (window in status line) selects that window and focuses it
 bind -n MouseDown1Status select-window -t =
 
